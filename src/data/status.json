@@ -1,32 +1,32 @@
 {
   "curahub": {
     "statusCode": 200,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "dmx-rustdesk-clients": {
     "statusCode": 200,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "hsbi-gpt": {
     "statusCode": 200,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "strata": {
     "statusCode": 200,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "video-wall": {
     "statusCode": 200,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "vvz": {
     "statusCode": null,
     "skipped": true,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   },
   "vvzauberer": {
     "statusCode": null,
     "skipped": true,
-    "checkedAt": "2026-11-30T20:52:25.136Z"
+    "checkedAt": "2026-12-04T06:48:27.420Z"
   }
 }
