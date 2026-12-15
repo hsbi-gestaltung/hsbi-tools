@@ -1,6 +1,6 @@
 ---
 title: "CuraHub"
-url: "https://curahub.krullmann.com"
+url: "https://curahub.hsbi-gestaltung.de"
 description: "Digitale Ausstellungsräume der HSBI."
 author: "Marvin Krullmann"
 status: "live"
